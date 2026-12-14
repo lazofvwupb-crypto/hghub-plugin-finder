@@ -1,0 +1,55 @@
+﻿{
+  "name": "HGhub 片源插件集",
+  "description": "好好看 + 多多追剧 + 101Movies + 短剧网123 + 短剧大全 + 爱玉短剧",
+  "plugins": [
+    {
+      "id": "hhkan",
+      "name": "好好看",
+      "version": "1.1.2",
+      "description": "好好看影视源（hhkan0.com）",
+      "url": "plugins/hhkan/hhkan.js"
+    },
+    {
+      "id": "duoduo",
+      "name": "多多追剧",
+      "version": "1.1.2",
+      "description": "多多追剧影视源（duoduozhuiju.com）",
+      "url": "plugins/duoduo/duoduo.js"
+    },
+    {
+      "id": "101movies",
+      "name": "101Movies",
+      "version": "1.1.3",
+      "description": "101Movies 影视源（101movies.pages.dev）",
+      "url": "plugins/101movies/101movies.js"
+    },
+    {
+      "id": "djw123",
+      "name": "短剧网123",
+      "version": "1.0.3",
+      "description": "短剧网123 免费短剧源（djw123.com）",
+      "url": "plugins/djw123/djw123.js"
+    },
+    {
+      "id": "djdq",
+      "name": "短剧大全",
+      "version": "1.0.4",
+      "description": "短剧大全影视源（djdq.org）",
+      "url": "plugins/djdq/djdq.js"
+    },
+    {
+      "id": "aiyushort",
+      "name": "爱玉短剧",
+      "version": "1.2.3",
+      "description": "爱玉短剧影视源（aiyushort.com）",
+      "url": "plugins/aiyushort/aiyushort.js"
+    },
+    {
+      "id": "kankanya",
+      "name": "看看鸭",
+      "version": "1.0.5",
+      "description": "看看鸭影视源（kankanya.pro）",
+      "url": "plugins/kankanya/kankanya.js"
+    }
+  ]
+}

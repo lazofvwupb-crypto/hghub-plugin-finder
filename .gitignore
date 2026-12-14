@@ -1,0 +1,25 @@
+# ---- Gradle / Android build outputs ----
+.gradle/
+build/
+app/build/
+*.iml
+.idea/
+.cxx/
+
+# ---- Local machine config (never commit) ----
+local.properties
+keystore.properties
+keystore/
+*.jks
+*.keystore
+
+# ---- Scratch / analysis dumps ----
+dep.txt
+dependencies.txt
+tools/plugins_dump.json
+tools/__pycache__/
+
+# ---- dist: only the latest ASCII-named release APK is tracked; old versions live in GitHub Releases ----
+dist/HGhub插件查找器-*.apk
+dist/HGhubPluginFinder-1.*.apk
+dist/HGhubPluginFinder-v*.apk

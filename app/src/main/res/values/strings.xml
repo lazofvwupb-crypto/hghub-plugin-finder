@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HGhub 片源插件查找器</string>
+    <string name="search_hint">搜索插件名 / ID / 作者 / 关键词 / 分类</string>
+    <string name="refresh">刷新</string>
+    <string name="settings">设置</string>
+    <string name="plugin_details">插件详情</string>
+    <string name="plugin_id">插件 ID</string>
+    <string name="plugin_version">版本</string>
+    <string name="plugin_author">作者</string>
+    <string name="plugin_description">描述</string>
+    <string name="plugin_js_url">JS 地址</string>
+    <string name="plugin_source">来源清单</string>
+    <string name="no_plugins_found">没有找到插件</string>
+    <string name="no_plugins_found_hint">下拉刷新，或在「源」里换一个清单地址 / 添加自定义源</string>
+    <string name="loading">正在拉取插件清单…</string>
+    <string name="error_loading">加载失败</string>
+    <string name="retry">重试</string>
+    <string name="copy_js_url">复制 JS 地址</string>
+    <string name="open_in_browser">浏览器打开</string>
+    <string name="download_js">下载到手机</string>
+    <string name="downloaded">已下载</string>
+    <string name="copied_to_clipboard">已复制到剪贴板</string>
+    <string name="download_ok">已下载到应用私有目录（%1$d 字符）</string>
+    <string name="download_failed">下载失败：%1$s</string>
+    <string name="custom_source_url">插件清单地址（每行一个；支持 manifest.json / Markdown / HTML 链接页 / 链接列表 / 仓库页 / 单个插件 JS）</string>
+    <string name="default_source_url">默认清单地址</string>
+    <string name="default_source_label">内置默认清单地址</string>
+    <string name="invalid_source">请至少填写一个 http(s) 地址</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="restore_default">恢复默认</string>
+    <string name="restore_defaults">恢复默认源</string>
+    <string name="clear_cache">清除缓存</string>
+    <string name="cache_cleared">已清除 %1$d 个缓存文件</string>
+    <string name="sources_saved">清单地址已保存</string>
+    <string name="sources_saved_with_skipped">清单地址已保存（忽略 %1$d 行无效输入）</string>
+    <string name="sources_restored">已恢复默认清单地址</string>
+    <string name="sources_empty">至少保留一个清单地址</string>
+    <string name="unknown">未知</string>
+    <string name="count_format">共 %1$d 个插件</string>
+    <string name="count_multi_format">共 %1$d 个插件 · 来自 %2$d 个清单</string>
+    <string name="count_filtered_format">匹配 %1$d / %2$d 个插件</string>
+    <string name="cached_hint">网络不可用，显示的是本地缓存</string>
+    <string name="update_time_format">更新于 %1$s</string>
+    <string name="plugin_js_hint">这是 HGhub 片源插件的 JS 文件地址，复制后可在支持 HPP 协议的播放器里导入。</string>
+
+    <!-- v2.0 底部导航 / 页面标题 -->
+    <string name="tab_recommend">推荐</string>
+    <string name="tab_categories">分类</string>
+    <string name="tab_all">全部</string>
+    <string name="tab_sources">插件源</string>
+    <string name="categories_title">分类</string>
+    <string name="all_plugins_title">全部插件</string>
+    <string name="sources_title">插件源</string>
+
+    <!-- v2.0 推荐页 -->
+    <string name="section_daily">编辑精选</string>
+    <string name="section_daily_sub">今日推荐 · 每天轮换</string>
+    <string name="section_multi">多库收录</string>
+    <string name="section_multi_sub">被多个清单同时收录的口碑插件</string>
+    <string name="section_tools">工具 &amp; 搜索</string>
+    <string name="section_tools_sub">搜索工具、直播与吃瓜资讯</string>
+    <string name="section_fresh">新发现</string>
+    <string name="section_fresh_sub">本次刷新新出现的插件</string>
+    <string name="section_top">高星推荐</string>
+    <string name="section_top_sub">来自社区高星仓库</string>
+    <string name="more">更多 ›</string>
+    <string name="recommend_empty">还没有插件数据，下拉刷新试试</string>
+    <string name="recommend_empty_hint">点右上角刷新，或到「插件源」里添加你自己的清单</string>
+
+    <!-- v2.0 源管理 -->
+    <string name="add_source">＋ 添加自定义源</string>
+    <string name="add_source_title">添加自定义源</string>
+    <string name="source_url_hint">粘贴清单 / 仓库 / 网页 / 插件 JS 地址</string>
+    <string name="guide_supported">自动适配以下任意一种：\n• 标准 HGhub manifest.json（数组 / 对象 / 映射）\n• Markdown 或 HTML 里的插件 .js 链接\n• 纯文本链接列表（每行一个 .js）\n• GitHub 仓库地址（自动扫描仓库里的插件）\n• 单个插件 JS 地址（读取其中的 meta）</string>
+    <string name="test_adapt">测试适配</string>
+    <string name="testing">正在测试适配…</string>
+    <string name="adapt_ok">适配成功：%1$s · 找到 %2$d 个插件</string>
+    <string name="adapt_failed">适配失败：%1$s</string>
+    <string name="adapt_samples">示例：%1$s</string>
+    <string name="add_and_refresh">保存并刷新</string>
+    <string name="source_saved">已添加自定义源，正在刷新…</string>
+    <string name="source_exists">该地址已在源列表里</string>
+    <string name="source_url_empty">请先输入地址</string>
+    <string name="source_hint">点按源查看它的插件；自定义源可移除</string>
+    <string name="remove">移除</string>
+    <string name="remove_source_title">移除自定义源</string>
+    <string name="remove_source_msg">确定移除「%1$s」吗？</string>
+    <string name="removed">已移除</string>
+    <string name="restored_defaults">已恢复默认源</string>
+    <string name="status_not_fetched">尚未拉取</string>
+    <string name="status_cache_fallback">缓存兜底</string>
+    <string name="status_failed">失败</string>
+    <string name="source_plugins_empty">这个源没有缓存插件，先回首页刷新一下</string>
+    <string name="source_fetch_tip">共 %1$d 个清单 · 下拉或点刷新重新适配</string>
+
+    <!-- v2.0 分类 / 搜索 -->
+    <string name="chip_all">全部</string>
+    <string name="chip_adult">含成人内容</string>
+    <string name="listed_by_format">%1$d 个清单收录</string>
+    <string name="listed_new">新</string>
+    <string name="detail_listed_format">被 %1$d 个清单收录</string>
+    <string name="category_card_count">%1$d 个插件</string>
+    <string name="adult_confirm_msg">以下分类包含成人向插件，请确认你已年满 18 岁并自行判断是否继续查看。</string>
+    <string name="adult_confirm_ok">已满 18 岁，继续</string>
+    <string name="adult_badge">需确认</string>
+    <string name="adult_title">成人内容</string>
+    <string name="adult_locked_count">需确认后查看</string>
+    <string name="adult_locked_desc">成人向内容（需确认）</string>
+    <string name="adult_card_name">🔞 成人</string>
+    <string name="adult_chip_locked">🔞 成人</string>
+    <string name="source_custom_desc">自定义清单源 · 自动适配格式</string>
+    <string name="source_builtin_badge">内置</string>
+    <string name="source_custom_badge">自定义</string>
+    <string name="adapter_pending">待适配</string>
+    <string name="loading_plugins">正在拉取插件源…</string>
+    <string name="refreshing_tip">正在刷新…</string>
+    <string name="all_categories_count">共 %1$d 个分类 · 点击查看该分类下的片源插件</string>
+    <string name="search_no_result_hint">换个关键词，或清空搜索 / 切换分类试试</string>
+    <string name="category_empty_hint">该分类下暂时没有插件，去其他分类看看，或下拉刷新试试</string>
+    <string name="source_empty_hint">这个源暂时没有插件，下拉刷新重试，或在「插件源」里移除它</string>
+    <string name="fresh_empty_hint">多刷新几次，新收录的插件会出现在这里</string>
+    <string name="status_filtered_time_format">筛选出 %1$d / %2$d 个插件 · 更新于 %3$s</string>
+    <string name="sources_partial_fail">有 %1$d 个源拉取失败，已用缓存或跳过</string>
+    <string name="restore_defaults_msg">将所有源恢复为内置的 9 个默认清单？自定义源会被移除。</string>
+</resources>
