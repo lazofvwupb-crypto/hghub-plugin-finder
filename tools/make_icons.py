@@ -2,7 +2,9 @@
 from PIL import Image, ImageDraw
 import os
 
-BASE = r"C:\Users\31348\Documents\deepseek-harness\default-workspace\hghub-plugin-finder\app\src\main\res"
+BASE = os.path.join(
+    os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "app", "src", "main", "res"
+)
 SIZES = {"mdpi": 48, "hdpi": 72, "xhdpi": 96, "xxhdpi": 144, "xxxhdpi": 192}
 
 TOP = (94, 53, 177)      # 深紫
@@ -96,4 +98,3 @@ fg.paste(glyph, (off, off), glyph)
 fg.save(os.path.join(fg_dir, "ic_launcher_foreground.png"), "PNG")
 
 print("icons written:", sorted(SIZES), "foreground:", fg_size)
-
